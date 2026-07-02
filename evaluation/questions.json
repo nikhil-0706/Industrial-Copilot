@@ -1,0 +1,21 @@
+[
+    {
+        "question":"How do I lubricate a bearing?",
+        "expected_page":178
+    },
+
+    {
+        "question":"How should grease be filled?",
+        "expected_page":178
+    },
+
+    {
+        "question":"What causes overheating?",
+        "expected_page":180
+    },
+
+    {
+        "question":"How to inspect seals?",
+        "expected_page":179
+    }
+]
